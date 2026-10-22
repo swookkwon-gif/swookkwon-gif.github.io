@@ -1,0 +1,3 @@
+# Draft site - prevent indexing until official domain launch
+User-agent: *
+Disallow: /
