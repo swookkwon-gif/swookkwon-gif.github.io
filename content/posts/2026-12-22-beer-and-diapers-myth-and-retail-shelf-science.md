@@ -10,7 +10,20 @@ tags: ["Market Basket Analysis", "Data Mining", "Retail Analytics", "Shelf Manag
 
 *"어느 대형 마트가 장바구니 데이터를 돌려봤더니 금요일 저녁 기저귀를 사는 아빠들이 맥주도 같이 사더라. 두 품목을 옆에 진열했더니 매출이 확 뛰었다."*
 
-Kimiz Dalkir의 *Knowledge Management in Theory and Practice*(8장)에도 한 편의점 체인의 사례로 똑같은 일화가 실려 있습니다. 그런데 이 유명한 이야기, 진짜일까요? 그리고 실제 데이터를 공개한 적은 있을까요? 궁금해서 원출처와 후속 연구까지 파고들어 봤습니다.
+Kimiz Dalkir의 *Knowledge Management in Theory and Practice*(1판 p.221~222 / 2판 p.273, Box 8.1)에도 한 편의점 체인의 사례로 똑같은 일화가 실려 있습니다. 그런데 이 유명한 이야기, 진짜일까요? 그리고 실제 데이터를 공개한 적은 있을까요? 궁금해서 원출처와 후속 연구까지 파고들어 봤습니다.
+
+### 덤으로 발견한 교과서 속 이중 아이러니
+
+재미있는 장면이 하나 있습니다. Dalkir는 두 판본 모두 ‘맥주와 기저귀’ 사례 바로 앞 문단에서 벤저민 디즈레일리(Benjamin Disraeli)의 격언을 끌어와 **"통계에는 반드시 현실 검증(reality check)이 필요하다"**고 경고합니다.
+
+> *"There are three kinds of lies: lies, damned lies and statistics."* (거짓말에는 세 가지가 있다. 거짓말, 새빨간 거짓말, 그리고 통계.)
+
+정작 **이 인용구와 바로 아래 사례 모두 팩트체크에서 어긋납니다.**
+
+1. **디즈레일리는 이 말을 한 적이 없습니다.** 그의 연설·서한·저작 어디에도 기록이 없습니다. 1907년 마크 트웨인(Mark Twain)이 자서전에서 *"디즈레일리의 말로 알려진(the remark attributed to Disraeli)"*이라고 소개하며 널리 퍼뜨렸고, 실제 기원은 1891~1892년 무명 인용과 1895년 영국 정치가 레너드 코트니(Leonard H. Courtney)의 연설(*"Wise Statesman"*)로 거슬러 올라가는 작자 미상의 격언입니다.
+2. **바로 아래 ‘맥주와 기저귀’ 사례 역시 두 판본 모두 참고문헌·각주·출처·기업명이 단 하나도 없습니다.** 드럭스토어 체인(Osco Drug)을 편의점 체인(convenience stores)으로 적고, 출처 검증 없이 통설을 그대로 옮겼습니다.
+
+‘현실 검증’을 강조하는 문장의 인용구 출처도 틀렸고, 바로 다음 박스의 사례도 출처가 빠져 있는 셈입니다.
 
 ---
 
@@ -70,4 +83,7 @@ Kimiz Dalkir의 *Knowledge Management in Theory and Practice*(8장)에도 한 �
 4. Ram Bezawada, Subramanian Balachander, & P. K. Kannan (2009), *"Cross-Category Effects of Aisle and Display Placements: A Spatial Modeling Approach and Insights,"* *Journal of Marketing*, 73(3), 99–113.
 5. Pierre Chandon, J. Wesley Hutchinson, Eric T. Bradlow, & Scott H. Young (2009), *"Does In-Store Marketing Work? Effects of the Number and Position of Shelf Facings on Brand Attention and Evaluation at the Point of Purchase,"* *Journal of Marketing*, 73(6), 1–17.
 6. Sam K. Hui, J. Jeffrey Inman, Yanliu Huang, & Jacob Suher (2013), *"The Effect of In-Store Travel Distance on Unplanned Spending: Applications to Mobile Promotion Strategies,"* *Journal of Marketing*, 77(2), 1–16. [NYU Stern Research Summary](https://www.stern.nyu.edu/experience-stern/faculty-research/hui-mobilead-increase-spending)
-7. Kimiz Dalkir, *Knowledge Management in Theory and Practice*, Chapter 8 (*Knowledge Management Tools*, "Beer with Your Diapers?" vignette).
+7. Kimiz Dalkir, *Knowledge Management in Theory and Practice* (1st ed., pp. 221–222; 2nd ed. with Jay Liebowitz, p. 273, Box 8.1 *"A vignette: Beer with your diapers"*).
+8. University of York, Department of Mathematics, *"Lies, Damned Lies and Statistics"*. [https://www.york.ac.uk/depts/maths/histstat/lies.htm](https://www.york.ac.uk/depts/maths/histstat/lies.htm)
+9. The Phrase Finder, *"Lies, damned lies, and statistics"*. [https://www.phrases.org.uk/meanings/lies-damned-lies-and-statistics.html](https://www.phrases.org.uk/meanings/lies-damned-lies-and-statistics.html)
+10. Wikipedia, *"Lies, damned lies, and statistics"*. [https://en.wikipedia.org/wiki/Lies,_damned_lies,_and_statistics](https://en.wikipedia.org/wiki/Lies,_damned_lies,_and_statistics)
